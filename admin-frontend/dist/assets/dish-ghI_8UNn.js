@@ -1,0 +1,1 @@
+import{r as s}from"./request-BIbBwvh1.js";const t={list:()=>s.get("/admin/dishes"),detail:e=>s.get(`/admin/dishes/${e}`),create:e=>s.post("/admin/dishes",e),update:(e,d)=>s.put(`/admin/dishes/${e}`,d),delete:e=>s.delete(`/admin/dishes/${e}`)};export{t as d};

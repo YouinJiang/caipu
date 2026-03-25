@@ -1,0 +1,1 @@
+import{r as e}from"./request-BIbBwvh1.js";const c={list:()=>e.get("/cart"),add:(t,r)=>e.post("/cart",{dishId:t,quantity:r}),update:(t,r)=>e.put(`/cart/${t}`,{quantity:r}),delete:t=>e.delete(`/cart/${t}`),clear:()=>e.delete("/cart/clear")};export{c};
